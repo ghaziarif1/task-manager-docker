@@ -1,0 +1,18 @@
+{
+  "name": "task-manager-api",
+  "version": "1.0.0",
+  "description": "Simple task manager API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": ["express", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.10.0",
+    "cors": "^2.8.5"
+  }
+}
